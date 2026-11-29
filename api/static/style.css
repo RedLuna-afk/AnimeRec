@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10111b;
+    color: #f5f5f7;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px 20px;
+}
+
+header {
+    margin-bottom: 35px;
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a78bfa;
+}
+
+.subtitle {
+    color: #9293a5;
+    margin-top: 8px;
+}
+
+.search {
+    background: #1b1c2b;
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #34354a;
+    border-radius: 8px;
+    background: #10111b;
+    color: white;
+    font-size: 15px;
+}
+
+button {
+    padding: 13px 20px;
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #7c3aed;
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: #9293a5;
+    margin-bottom: 22px;
+}
+
+.anime-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #1b1c2b;
+    border: 1px solid #292a3d;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 12px;
+    transition: transform 0.2s;
+}
+
+.anime-card:hover {
+    transform: translateY(-3px);
+    border-color: #8b5cf6;
+}
+
+.rank {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a78bfa;
+    width: 35px;
+}
+
+.anime-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.anime-info h2 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.anime-info p {
+    color: #9293a5;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.score {
+    text-align: right;
+}
+
+.score span {
+    display: block;
+    color: #9293a5;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.score strong {
+    color: #a78bfa;
+}
+
+footer {
+    text-align: center;
+    color: #65667a;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    form {
+        flex-direction: column;
+    }
+
+    .anime-card {
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .anime-info h2 {
+        font-size: 14px;
+    }
+
+    .anime-info p {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeRec — Recommendations</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="logo">Anime<span>Rec</span></div>
+        <div class="subtitle">Your personal anime recommender</div>
+    </header>
+
+    <section class="search">
+        <form action="/" method="get">
+            <input
+                type="number"
+                name="user_id"
+                value="{{ user_id }}"
+                placeholder="Введите User ID"
+                min="1"
+                required
+            >
+            <button type="submit">Получить рекомендации</button>
+        </form>
+    </section>
+
+    <section class="recommendations">
+        <h1>Топ-10 для пользователя #{{ user_id }}</h1>
+        <p class="description">
+            Персональные рекомендации на основе ALS
+        </p>
+
+        {% for anime in recommendations %}
+        <div class="anime-card">
+            <div class="rank">{{ loop.index }}</div>
+
+            <div class="anime-info">
+                <h2>{{ anime.name }}</h2>
+                <p>{{ anime.genre }}</p>
+            </div>
+
+            <div class="score">
+                <span>Score</span>
+                <strong>{{ "%.4f"|format(anime.score) }}</strong>
+            </div>
+        </div>
+        {% endfor %}
+    </section>
+
+    <footer>
+        Powered by ALS · Optuna · FastAPI
+    </footer>
+</div>
+
+</body>
+</html>

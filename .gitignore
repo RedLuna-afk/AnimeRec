@@ -1,0 +1,16 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+mlflow.db
+mlruns/
+
+*.log
+.env
+
+data/raw/*
+data/processed/*
+models/*
+
+.DS_Store
